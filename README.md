@@ -1,16 +1,36 @@
-# React + Vite
+# FoodFacts App - Nutrition Search & Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features ✨
 
-Currently, two official plugins are available:
+- 🔍 Search 2M+ products via OpenFoodFacts API
+- 📱 Fully responsive design (mobile-first)
+- 💾 Save/Remove favorites with local state
+- 📊 Detailed nutrition info (calories, macros per 100g)
+- 🎨 Modern emerald green theme with smooth animations
+- ✅ Error handling, loading states, accessibility
+- 🚀 Optimized React 19 + Vite + ESLint clean
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Quick Start 🚀
 
-## React Compiler
+```bash
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Visit http://localhost:5175
 
-## Expanding the ESLint configuration
+## Usage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Home**: Search any food (min 2 chars)
+2. **Click card**: View full details
+3. **Save**: Add to favorites list
+4. **Saved page**: Manage your list
+
+## Tech Stack
+
+- React 19, React Router v7
+- Axios (API calls)
+- Tailwind-inspired CSS (custom vars)
+- Vite (fast HMR/build)
+- ESLint (code quality)
+
+Built & optimized by BLACKBOXAI
